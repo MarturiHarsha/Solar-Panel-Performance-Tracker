@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+solar_tracker.db
+.env
+.pytest_cache/
